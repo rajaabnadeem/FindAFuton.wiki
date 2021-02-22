@@ -1,4 +1,4 @@
-## Welcome to the QueÏt wiki!
+## Welcome to the FindAFuton wiki!
 
 This is an example based off of [AirBnb].
 
