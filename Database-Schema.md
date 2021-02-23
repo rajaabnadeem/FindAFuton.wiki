@@ -40,10 +40,12 @@
 | `body`            | string    | not null                       |
 | `rating`          | integer   | not null                       |
 | `authorId`        | string    | not null, indexed, foreign key |
+| `spotId`          | string    | not null, indexed, foreign key |
 | `createdAt`       | datetime  | not null                       |
 | `updatedAt`       | datetime  | not null                       |
 
 - `authorId` references `Users` table
+- `spotId` references `Spots` table
 - Sequelize `belongsTo` association with `Spots`
 - Sequelize `belongsTo` association with `Users`
 
